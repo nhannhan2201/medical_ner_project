@@ -1,0 +1,7 @@
+results/bert_checkpoints/
+results/*.pt
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+MACCROBAT2020/
+.env
